@@ -6,6 +6,15 @@ This project implements an automated, real-time data pipeline on **Google Cloud 
 
 # Build a Real-Time GCP Pipeline for Household Data Analysis
 
+##  Quick Links & Demonstration
+
+- **📺 Video Walkthrough:** [Real Time GCP Pipeline for Household Data Analysis Project Demonstration](https://youtu.be/5YD2PrZMgC8)
+- **📊 Live Interactive Dashboard:** [Household-ETL Looker Studio Report](https://lookerstudio.google.com/reporting/fbb59039-792e-4fa8-a121-eab53fe26b92)
+
+[![Project Demonstration Video](https://img.youtube.com/vi/5YD2PrZMgC8/0.jpg)](https://youtu.be/5YD2PrZMgC8)
+
+---
+
 ##  Project Overview
 
 This project implements an automated, event-driven data pipeline on **Google Cloud Platform (GCP)** designed to analyze household income and expenditure patterns.  
@@ -17,6 +26,8 @@ This pipeline automates the ingestion of raw CSV data, transforms it using serve
 ---
 
 ##  Architecture
+
+
 
 The pipeline follows a modern cloud-native architecture:
 
@@ -117,14 +128,15 @@ Execute the queries in `data-analysis-household.sql` within the BigQuery console
 
 ##  Project Structure
 
+```text
 ├── Code/
-│ ├── Cloud_Function_Code.py # Python script for GCS-triggered ETL
-│ ├── data-analysis-household.sql # BigQuery SQL for analytics & ML models
-│ └── requirements.txt # Python dependencies
+│   ├── Cloud_Function_Code.py       # Python script for GCS-triggered ETL
+│   ├── data-analysis-household.sql  # BigQuery SQL for analytics & ML models
+│   └── requirements.txt             # Python dependencies
 ├── Data/
-│ ├── census.csv # Historical household data
-│ └── New_Data.csv # Sample batch data for ingestion
+│   ├── census.csv                   # Historical household data
+│   └── New_Data.csv                 # Sample batch data for ingestion 
 ├── Documentation/
-│ ├── Architecture_Diagram.jpg # Visual flow of the GCP pipeline
-│ └── Solution_Methodology.pdf # Detailed project walkthrough
-└── README.md # Project documentation
+│   ├── Architecture_Diagram.jpg     # Visual flow of the GCP pipeline
+│   └── Solution_Methodology.pdf     # Detailed project walkthrough
+└── README.md                        # Project documentation

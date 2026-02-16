@@ -8,10 +8,10 @@ This project implements an automated, real-time data pipeline on **Google Cloud 
 
 ##  Quick Links & Demonstration
 
-- **📺 Video Walkthrough:** [Real Time GCP Pipeline for Household Data Analysis Project Demonstration](https://youtu.be/5YD2PrZMgC8)
-- **📊 Live Interactive Dashboard:** [Household-ETL Looker Studio Report](https://lookerstudio.google.com/reporting/fbb59039-792e-4fa8-a121-eab53fe26b92)
+- **Video Walkthrough:** [Real Time GCP Pipeline for Household Data Analysis Project Demonstration](https://youtu.be/5YD2PrZMgC8)
+- **Live Interactive Dashboard:** [Household-ETL Looker Studio Report](https://lookerstudio.google.com/reporting/fbb59039-792e-4fa8-a121-eab53fe26b92)
 
-[![Project Demonstration Video](https://img.youtube.com/vi/5YD2PrZMgC8/0.jpg)](https://youtu.be/5YD2PrZMgC8)
+[![Project Demonstration Video](/Documentation/Architecture%20Diagram.png)](https://youtu.be/5YD2PrZMgC8)
 
 ---
 
